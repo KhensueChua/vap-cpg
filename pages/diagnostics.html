@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en" class="auth-pending">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagnostics | VAP Care Pathway</title>
+    <link rel="stylesheet" href="../css/style.css">
+<style>.auth-pending body{visibility:hidden}</style>
+<link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body data-root="../" data-clinical="yes">
+<div class="app-shell"><aside class="sidebar"><a class="side-brand" href="../index.html"><img src="../images/auplogo-transparent.png" alt="AUP logo"><span><strong>VAP Care Pathway</strong><small>Clinical Learning System</small></span></a><h3>WORKSPACE</h3><nav aria-label="Clinical navigation"><a href="../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg><span>Dashboard</span></a><a href="../pages/patient.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2 M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8"/></svg><span>Patient Profile</span></a><a href="../pages/assessment.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span>Nursing Assessment</span></a><a href="../pages/diagnostics.html" class="active" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6 M10 3v7l-6 9a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-6-9V3 M7 16h10"/></svg><span>Diagnostic Results Review</span></a><a href="../pages/pathway.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v5 M5 16v-4h14v4 M12 8v4 M2 16h6v5H2z M16 16h6v5h-6z"/></svg><span>Nursing Care Prioritization</span></a><a href="../pages/treatment.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span>Nursing Interventions</span></a><a href="../pages/evaluation.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v4H9z M9 5H5v16h14V5h-4 M8 14l3 3 5-6"/></svg><span>Evaluation</span></a><a href="../pages/references.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 5v15M3 4h5l4 2 4-2h5v15h-5l-4 2-4-2H3z"/></svg><span>Guidelines &amp; References</span></a></nav><div class="side-note">AUP · College of Nursing<br>Educational use only</div></aside><div class="workspace"><header class="navbar"><div><strong>Diagnostic Results Review</strong><p>Clinical Learning System</p></div></header><main class="content">
+<div id="recordPanel" class="form-section"></div>
+
+        <h1>Diagnostic Evaluation</h1>
+        <p>Record the patient's imaging, laboratory, and microbiological findings.</p>
+
+        <form id="diagnosticsForm">
+
+            <section class="form-section">
+                <h2>1. Chest Imaging</h2>
+
+                <div class="form-group">
+                    <label for="imagingType">Imaging Type</label>
+                    <select id="imagingType">
+                        <option value="">Select imaging</option>
+                        <option>Chest X-ray</option>
+                        <option>Chest CT Scan</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="imagingDate">Date of Imaging</label>
+                    <input type="date" id="imagingDate">
+                </div>
+
+                <div class="form-group">
+                    <label for="imagingResult">Imaging Findings</label>
+                    <select id="imagingResult">
+                        <option value="">Select finding</option>
+                        <option>New infiltrate</option>
+                        <option>Progressive infiltrate</option>
+                        <option>Persistent infiltrate</option>
+                        <option>Consolidation</option>
+                        <option>Cavitation</option>
+                        <option>Pneumatoceles (infants)</option>
+                        <option>No significant findings</option>
+                        <option>Other / Unspecified</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="imagingNotes">Radiology Report / Notes</label>
+                    <textarea id="imagingNotes"
+                        placeholder="Enter the radiology findings..."></textarea>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h2>2. Complete Blood Count (CBC)</h2>
+
+                <div class="form-group">
+                    <label for="wbc">White Blood Cell Count (WBC)</label>
+                    <input type="number" id="wbc" step="0.1"
+                        placeholder="Enter WBC count">
+                </div>
+
+                <div class="form-group">
+                    <label for="neutrophils">Neutrophils (%)</label>
+                    <input type="number" id="neutrophils"
+                        min="0" max="100" step="0.1"
+                        placeholder="Enter neutrophil percentage">
+                </div>
+
+                <div class="form-group">
+                    <label for="cbcDate">Date of CBC</label>
+                    <input type="date" id="cbcDate">
+                </div>
+
+                <div class="form-group">
+                    <label for="cbcNotes">CBC Interpretation / Notes</label>
+                    <textarea id="cbcNotes"
+                        placeholder="Enter laboratory interpretation..."></textarea>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h2>3. Microbiological Examination</h2>
+
+                <div class="form-group">
+                    <label for="specimen">Specimen Type</label>
+                    <select id="specimen">
+                        <option value="">Select specimen</option>
+                        <option>Endotracheal aspirate</option>
+                        <option>Bronchoalveolar lavage (BAL)</option>
+                        <option>Protected specimen brush</option>
+                        <option>Blood culture</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="cultureDate">Specimen Collection Date</label>
+                    <input type="date" id="cultureDate">
+                </div>
+
+                <div class="form-group">
+                    <label for="cultureResult">Culture Result</label>
+                    <select id="cultureResult">
+                        <option value="">Select result</option>
+                        <option>Positive</option>
+                        <option>Negative</option>
+                        <option>Pending</option>
+                        <option>Not performed</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="organism">Organism Identified</label>
+                    <input type="text" id="organism"
+                        placeholder="Enter identified organism">
+                </div>
+
+                <div class="form-group">
+                    <label for="microNotes">Additional Microbiology Notes</label>
+                    <textarea id="microNotes"
+                        placeholder="Enter additional findings..."></textarea>
+                </div>
+            </section>
+
+            <button type="submit" class="save-diagnostics-btn">
+    Save Diagnostic Results
+</button>
+
+        </form>
+
+    </main></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/auth-config.js"></script>
+<script src="../js/auth.js"></script>
+</body>
+</html>

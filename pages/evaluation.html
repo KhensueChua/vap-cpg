@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" class="auth-pending">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluation | VAP Care Pathway</title>
+    <link rel="stylesheet" href="../css/style.css">
+<style>.auth-pending body{visibility:hidden}</style>
+<link rel="stylesheet" href="../css/dashboard.css">
+<link rel="stylesheet" href="../css/care-refined.css">
+</head>
+<body data-root="../" data-clinical="yes">
+<div class="app-shell"><aside class="sidebar"><a class="side-brand" href="../index.html"><img src="../images/auplogo-transparent.png" alt="AUP logo"><span><strong>VAP Care Pathway</strong><small>Clinical Learning System</small></span></a><h3>WORKSPACE</h3><nav aria-label="Clinical navigation"><a href="../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg><span>Dashboard</span></a><a href="../pages/patient.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2 M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8"/></svg><span>Patient Profile</span></a><a href="../pages/assessment.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span>Nursing Assessment</span></a><a href="../pages/diagnostics.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6 M10 3v7l-6 9a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-6-9V3 M7 16h10"/></svg><span>Diagnostic Results Review</span></a><a href="../pages/pathway.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v5 M5 16v-4h14v4 M12 8v4 M2 16h6v5H2z M16 16h6v5h-6z"/></svg><span>Nursing Care Prioritization</span></a><a href="../pages/treatment.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span>Nursing Interventions</span></a><a href="../pages/evaluation.html" class="active" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v4H9z M9 5H5v16h14V5h-4 M8 14l3 3 5-6"/></svg><span>Evaluation</span></a><a href="../pages/references.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 5v15M3 4h5l4 2 4-2h5v15h-5l-4 2-4-2H3z"/></svg><span>Guidelines &amp; References</span></a></nav><div class="side-note">AUP · College of Nursing<br>Educational use only</div></aside><div class="workspace"><header class="navbar"><div><strong>Evaluation</strong><p>Clinical Learning System</p></div></header><main class="content"><div id="recordPanel" class="form-section"></div><h1>Patient Evaluation</h1><p>Case-based educational guidance · Not a treatment order.</p><section id="careGuide" class="form-section" data-mode="evaluation"></section><form id="evaluationForm">
+
+            <section class="form-section">
+                <h2>1. Respiratory Status</h2>
+
+                <div class="form-group">
+                    <label for="oxygenation">Oxygenation Status</label>
+                    <select id="oxygenation" name="oxygenation">
+                        <option value="">Select status</option>
+                        <option>Improved</option>
+                        <option>Unchanged</option>
+                        <option>Worsened</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="breathSounds">Breath Sounds</label>
+                    <select id="breathSounds" name="breathSounds">
+                        <option value="">Select findings</option>
+                        <option>Improved</option>
+                        <option>Unchanged</option>
+                        <option>Worsened</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="secretions">Respiratory Secretions</label>
+                    <select id="secretions" name="secretions">
+                        <option value="">Select findings</option>
+                        <option>Decreased</option>
+                        <option>Unchanged</option>
+                        <option>Increased</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h2>2. Vital Signs and Infection Indicators</h2>
+
+                <div class="form-group">
+                    <label for="temperature">Temperature (°C)</label>
+                    <input type="number" id="temperature" name="temperature"
+                           step="0.1" placeholder="Enter temperature">
+                </div>
+
+                <div class="form-group">
+                    <label for="spo2">Oxygen Saturation (%)</label>
+                    <input type="number" id="spo2" name="spo2"
+                           min="0" max="100" placeholder="Enter SpO2">
+                </div>
+
+                <div class="form-group">
+                    <label for="infectionSigns">Signs of Infection</label>
+                    <select id="infectionSigns" name="infectionSigns">
+                        <option value="">Select findings</option>
+                        <option>Improved</option>
+                        <option>Unchanged</option>
+                        <option>Worsened</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h2>3. Response to Interventions</h2>
+
+                <div class="form-group">
+                    <label for="airwayClearance">Airway Clearance</label>
+                    <select id="airwayClearance" name="airwayClearance">
+                        <option value="">Select status</option>
+                        <option>Effective</option>
+                        <option>Partially Effective</option>
+                        <option>Ineffective</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="patientResponse">Overall Patient Response</label>
+                    <select id="patientResponse" name="patientResponse">
+                        <option value="">Select response</option>
+                        <option>Improved</option>
+                        <option>Partially Improved</option>
+                        <option>No Improvement</option>
+                        <option>Deteriorated</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="evaluationNotes">Evaluation Notes</label>
+                    <textarea id="evaluationNotes" name="evaluationNotes"
+                              rows="5"
+                              placeholder="Document actual findings and patient response..."></textarea>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h2>4. Overall Evaluation</h2>
+
+                <div class="form-group">
+                    <label for="overallEvaluation">Goal Achievement</label>
+                    <select id="overallEvaluation" name="overallEvaluation">
+                        <option value="">Select evaluation</option>
+                        <option>Goal Met</option>
+                        <option>Goal Partially Met</option>
+                        <option>Goal Not Met</option>
+                    </select>
+                </div>
+
+                <button type="submit">Complete Case and Return to Dashboard</button>
+                <button type="reset" class="clear-button">Clear Form</button>
+            </section>
+
+        </form>
+
+    </main></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/auth-config.js"></script>
+<script src="../js/auth.js"></script>
+</body>
+</html>

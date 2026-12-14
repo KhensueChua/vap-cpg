@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" class="auth-pending">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Profile | VAP Care Pathway</title>
+    <link rel="stylesheet" href="../css/style.css">
+<style>.auth-pending body{visibility:hidden}</style>
+<link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body data-root="../" data-clinical="yes">
+<div class="app-shell"><aside class="sidebar"><a class="side-brand" href="../index.html"><img src="../images/auplogo-transparent.png" alt="AUP logo"><span><strong>VAP Care Pathway</strong><small>Clinical Learning System</small></span></a><h3>WORKSPACE</h3><nav aria-label="Clinical navigation"><a href="../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg><span>Dashboard</span></a><a href="../pages/patient.html" class="active" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2 M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8"/></svg><span>Patient Profile</span></a><a href="../pages/assessment.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span>Nursing Assessment</span></a><a href="../pages/diagnostics.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6 M10 3v7l-6 9a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-6-9V3 M7 16h10"/></svg><span>Diagnostic Results Review</span></a><a href="../pages/pathway.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v5 M5 16v-4h14v4 M12 8v4 M2 16h6v5H2z M16 16h6v5h-6z"/></svg><span>Nursing Care Prioritization</span></a><a href="../pages/treatment.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span>Nursing Interventions</span></a><a href="../pages/evaluation.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v4H9z M9 5H5v16h14V5h-4 M8 14l3 3 5-6"/></svg><span>Evaluation</span></a><a href="../pages/references.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 5v15M3 4h5l4 2 4-2h5v15h-5l-4 2-4-2H3z"/></svg><span>Guidelines &amp; References</span></a></nav><div class="side-note">AUP · College of Nursing<br>Educational use only</div></aside><div class="workspace"><header class="navbar"><div><strong>Patient Profile</strong><p>Clinical Learning System</p></div></header><main class="content"><p class="privacy-note">Use assigned case codes or learning names only. Do not enter identifiable patient information.</p>
+<div id="recordPanel" class="form-section"></div>
+        <h1>Patient Profile</h1>
+        <p>Enter the patient's demographic and ventilation information.</p>
+
+        <form id="patientForm" autocomplete="off">
+            <section class="form-section">
+                <h2>1. Patient Information</h2>
+
+                <div class="form-group">
+                    <label for="patientName">Patient Name</label>
+                    <input type="text" id="patientName" placeholder="Enter a case code or assigned learning name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" min="0" step="any"
+       required placeholder="Enter age in years">
+                </div>
+
+                <div class="form-group">
+                    <label for="sex">Sex</label>
+                    <select id="sex" required>
+                        <option value="">Select sex</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="admissionDate">Date of Admission</label>
+                    <input type="date" id="admissionDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="unit">Patient Location</label>
+                    <select id="unit" required>
+                        <option value="">Select location</option>
+                        <option value="Adult ICU">Adult ICU</option>
+                        <option value="Pediatric ICU">Pediatric ICU</option>
+                        <option value="Other Inpatient Unit">Other Inpatient Unit</option>
+                        <option value="Neonatal ICU">Neonatal ICU</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h2>2. Mechanical Ventilation Information</h2>
+
+                <div class="form-group">
+                    <label for="intubationDate">Date of Intubation</label>
+                    <input type="date" id="intubationDate">
+                </div>
+
+                <div class="form-group">
+                    <label for="ventStart">Date Mechanical Ventilation Started</label>
+                    <input type="date" id="ventStart">
+                </div>
+
+                <div class="form-group">
+                    <label for="airway">Artificial Airway</label>
+                    <select id="airway">
+                        <option value="">Select Airway</option>
+                        <option value="Endotracheal">Endotracheal Tube (ETT)</option>
+                        <option value="Tracheostomy">Tracheostomy Tube</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="ventMode">Ventilator Mode</label>
+                    <input type="text" id="ventMode" placeholder="e.g. SIMV, AC, or CPAP">
+                </div>
+
+                <div class="form-group">
+                    <label for="ventReason">Reason for Mechanical Ventilation</label>
+                    <textarea id="ventReason" placeholder="Enter reason for ventilation"></textarea>
+                </div>
+            </section>
+
+            <button type="submit">Save Patient Information</button>
+        </form>
+    </main></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/auth-config.js"></script>
+<script src="../js/auth.js"></script>
+</body>
+</html>
